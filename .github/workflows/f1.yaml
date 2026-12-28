@@ -1,0 +1,8 @@
+name: ravi
+on: workflow_dispatch
+jobs: 
+    ravisjob:
+        runs-on: ubuntu-latest
+        steps: 
+            - name: ravi
+              run: echo " i love u reevi"
